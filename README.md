@@ -6,7 +6,7 @@ A lightweight, standalone photo editor for desktop and mobile browsers. It runs 
 
 Download `index.html` and open it in a modern browser. No installation, build system, dependencies, or server required. Choose **Open photo**, or try the built-in sample.
 
-On a phone, a hosted copy is usually simpler to open than a local HTML file. Use the browser's download or share controls to retrieve exported images.
+**iPhone/iPad:** Open the hosted editor in Safari, tap Share, then Add to Home Screen, and enable Open as Web App if prompted. Open the icon once while connected and wait for the Offline ready status. Subsequent launches and editing can run offline, including import/export of photos already stored on the device. The browser can evict cached data, so keep the standalone HTML as a backup. Use the browser’s download or share controls to retrieve exported images.
 
 ## Features
 
@@ -48,3 +48,7 @@ Open `http://localhost:8080/tests/browser-regression.html`. The test page opens 
 - Reduced memory use for normal photo import.
 - Improved narrow-screen layout, larger touch targets, and export handling.
 - Kept a clean preset pixel-exact.
+
+### 1.1.2
+- Installable home-screen web app with a dedicated icon and standalone layout.
+- Offline application cache; photos are not cached or uploaded.
